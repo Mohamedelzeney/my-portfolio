@@ -1,15 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <title>Mohamed Elzeny</title>
-  <defs>
-    <linearGradient id="bg" x1="1" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4a0f1c"/>
-      <stop offset="0.65" stop-color="#150a0c"/>
-      <stop offset="1" stop-color="#0f0809"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <g transform="translate(256 256) scale(1.16) translate(-259 -258.5)">
-  <path fill="#f6efeb" d="M120 108H388V176H196V222H330V290H196V336H288V404H120Z"/>
-  <circle cx="356" cy="364" r="45" fill="#e02447"/>
+  <title>MZ</title>
+  <rect width="512" height="512" rx="112" fill="#12060a"/>
+  <g fill="#9e1220" transform="translate(256 256) scale(1.08) translate(-256 -256)">
+    <path d="M52 366V146H108L158 228L208 146H264V366H216V232L176 296H140L100 232V366Z"/>
+    <path d="M288 146H460V194L356 318H460V366H284V318L388 194H288Z"/>
   </g>
 </svg>
